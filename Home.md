@@ -3,4 +3,4 @@
 
 bienvenidos al proyecto de los vengadores.
 
-[Pasos para la instalacion](instalacion)
+[Pasos para la Instalacion](instalacion)
